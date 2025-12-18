@@ -29,7 +29,7 @@ go run .
 ### Docker 运行
 
 ```bash
-docker run -d -p 7860:7860 --env-file .env ghcr.io/mamocode/notion:latest
+docker run -d -p 7860:7860 --env-file .env ghcr.io/mamoworks/notion:latest
 ```
 
 ### Docker Compose
@@ -37,7 +37,7 @@ docker run -d -p 7860:7860 --env-file .env ghcr.io/mamocode/notion:latest
 ```yaml
 services:
   notion-proxy:
-    image: ghcr.io/mamocode/notion:latest
+    image: ghcr.io/mamoworks/notion:latest
     ports:
       - "7860:7860"
     environment:
